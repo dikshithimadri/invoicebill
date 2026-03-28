@@ -1,0 +1,253 @@
+* {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.container h1 {
+  text-align: center;
+  color: #fff;
+  font-size: 2.5em;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: 2px;
+}
+
+.form {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  border-radius: 15px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.form h2 {
+  color: white;
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  border-bottom: 3px solid white;
+  padding-bottom: 10px;
+}
+
+.form h3 {
+  color: white;
+  font-size: 1.3em;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+.form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 2px solid white;
+  border-radius: 8px;
+  font-size: 1em;
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form input:focus {
+  outline: none;
+  background: white;
+  transform: scale(1.02);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.form label {
+  color: white;
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+  font-size: 1.05em;
+}
+
+.form button {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.form button:active {
+  transform: translateY(-1px);
+}
+
+.item-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 15px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.item-row input {
+  margin: 0;
+  padding: 10px;
+  background: white;
+  border: 2px solid #fff;
+}
+
+.item-row span {
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  font-size: 1.1em;
+}
+
+.item-row button {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  padding: 10px 15px;
+  font-size: 0.9em;
+  margin: 0;
+  border-radius: 6px;
+}
+
+.item-row button:hover {
+  background: linear-gradient(135deg, #fa6e8f 0%, #ff3344 100%);
+}
+
+.invoice-box {
+  width: 800px;
+  margin: auto;
+  padding: 20px;
+  background: white;
+}
+
+.invoice-preview {
+  width: 800px;
+  margin: 20px auto;
+  padding: 30px;
+  background: linear-gradient(to bottom, #ffffff 0%, #f0f4ff 100%);
+  border: 3px solid #667eea;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.invoice-preview h2 {
+  color: #667eea;
+  font-size: 1.8em;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #764ba2;
+  padding-bottom: 10px;
+}
+
+.invoice-preview h3 {
+  color: #764ba2;
+  margin-top: 15px;
+}
+
+.invoice-preview p {
+  color: #333;
+  font-size: 1.05em;
+  margin: 8px 0;
+}
+
+.invoice-preview table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.invoice-preview th,
+.invoice-preview td {
+  border: 2px solid #667eea;
+  padding: 12px;
+  text-align: left;
+}
+
+.invoice-preview th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: bold;
+  font-size: 1.05em;
+}
+
+.invoice-preview td {
+  background: rgba(102, 126, 234, 0.05);
+  color: #333;
+}
+
+.invoice-preview tr:nth-child(even) td {
+  background: rgba(102, 126, 234, 0.1);
+}
+
+.invoice-preview button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.invoice-preview button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.invoice-preview button:active {
+  transform: translateY(-1px);
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  .invoice-preview,
+  .invoice-preview * {
+    visibility: visible;
+  }
+
+  .invoice-preview {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    border: none;
+    box-shadow: none;
+    background: white;
+  }
+
+  button {
+    display: none;
+  }
+}
